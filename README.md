@@ -19,16 +19,6 @@ An interactive **quality-control analytics dashboard** for a factory: track defe
 - What are the **top defect causes** (Pareto 80/20)?
 - When did quality **incidents** happen?
 
-## 🔑 Key findings (from the included data)
-
-- **Line D** has by far the highest defect rate (**9.4%** vs ~3.7% for the best line) — with a clear **spike in Jul–Aug**.
-- The **Night shift** (6.9%) and **Model-Pro** underperform across the board.
-- The **top 3 defect causes account for ~76%** of all defects — classic Pareto, so quality efforts should start there.
-
-| Defect Pareto | Defect rate by line | Monthly trend by line |
-| --- | --- | --- |
-| ![pareto](reports/pareto.png) | ![by line](reports/defect_rate_by_line.png) | ![trend](reports/monthly_trend.png) |
-
 ## 🧩 Dashboard features
 
 - **KPI header** — units inspected, defect rate, total defects, worst line, top defect
@@ -68,25 +58,7 @@ manufacturing-quality-dashboard/
 └── README.md
 ```
 
-## ⚙️ Run it yourself
-
-```bash
-git clone https://github.com/elayeboussama/manufacturing-quality-dashboard.git
-cd manufacturing-quality-dashboard
-pip install -r requirements.txt
-
-# data is included; to regenerate:  python src/generate_data.py
-streamlit run app.py
-```
-
 ## 🧰 Tech stack
 
 Python · SQL (SQLite) · pandas · Streamlit · Plotly · Matplotlib
 
-## 👤 Author
-
-**Oussama Elayeb** — [@elayeboussama](https://github.com/elayeboussama)
-
-## 📄 License
-
-MIT — see [LICENSE](LICENSE).
